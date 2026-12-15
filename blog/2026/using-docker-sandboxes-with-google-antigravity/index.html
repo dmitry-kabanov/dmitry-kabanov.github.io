@@ -7,7 +7,7 @@
     <title>Using Docker Sandboxes with Google Antigravity | Website of Dmitry Kabanov, Software Engineer</title>
     <meta name="viewport" content="width=device-width,minimum-scale=1">
     <meta name="description" content="Instruction on how to run the Google Antigravity AI agent inside a Docker Sandbox container">
-    <meta name="generator" content="Hugo 0.169.0">
+    <meta name="generator" content="Hugo 0.171.0">
     
     
     
@@ -78,7 +78,7 @@
 	<meta itemprop="description" content="Instruction on how to run the Google Antigravity AI agent inside a Docker Sandbox container">
 	<meta itemprop="datePublished" content="2026-10-31T00:00:00+00:00">
 	<meta itemprop="dateModified" content="2026-10-31T00:00:00+00:00">
-	<meta itemprop="wordCount" content="435">
+	<meta itemprop="wordCount" content="454">
 	<meta itemprop="keywords" content="Docker,Security,Ai,Agents">
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="Using Docker Sandboxes with Google Antigravity">
@@ -178,7 +178,9 @@
         <img src="https://dmitrykabanov.com/images/2026/docker-sbx-antigravity.png" style="width: 100%"/>
         <hr />
         </div><p>It is 2026, and it is common to run AI agents in a terminal or an integrated development environment for coding tasks.</p>
-<p>The problem is, AI agents can be insecure to run directly on your machine:
+<p>The problem is, AI agents can be insecure to run directly on your machine,
+hence, it would be nice to sandbox them.</p>
+<p>The danger of running agents without a sandbox is not theoretical;
 only in Summer 2026 were several incidents reported.<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>
 I have recently experienced a strange situation myself
 when <a href="https://antigravity.google/">Antigravity</a>, an AI agent from Google, has asked me
@@ -250,7 +252,6 @@ in May 2026&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink"
 </li>
 </ol>
 </div>
-
 <div id="ai-disclaimer" class="f8 mid-gray lh-copy bg-light-yellow bl bw3 pv1 ph3 mv3 dark-gray">
   <strong>Disclaimer on AI use</strong><br />
   The content of this blog post is written by me, Dmitry I.&nbsp;Kabanov.
@@ -326,6 +327,7 @@ in May 2026&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink"
     </div>
   </div>
 </footer>
+
 <div id="cookie-consent-banner" class="w-100 md:w-100" role="dialog" aria-live="polite" aria-label="Cookie consent banner">
   <p>
      We use cookies and Google Analytics to understand our audience.
@@ -339,6 +341,7 @@ in May 2026&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink"
 </div>
 
 <script src="/js/cookie-consent.js?1794004928" integrity="sha256-y3R9YzZg91evBqg2&#43;za3uSr0AfTPzx0AKdFOnY2nZ8g=" type="text/javascript" defer></script>
+
 
 
 </body>
