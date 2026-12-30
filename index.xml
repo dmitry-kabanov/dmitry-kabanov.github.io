@@ -244,5 +244,19 @@
 				<guid>https://dmitrykabanov.com/blog/2019/borel-sigma-algebra/</guid>
 				<description>&lt;p&gt;When one studies probability theory, a notion of a Borel \(\sigma\)-algebra arises.&#xA;Here we will look at what this is.&lt;/p&gt;</description>
 			</item>
+			<item>
+				<title>About me</title>
+				<link>https://dmitrykabanov.com/about/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://dmitrykabanov.com/about/</guid>
+				<description>&lt;p&gt;Hi! My name is Dmitry Kabanov.&#xA;This is my short professional biography.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Publications</title>
+				<link>https://dmitrykabanov.com/publications/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://dmitrykabanov.com/publications/</guid>
+				<description>List of scientific publications of Dmitry Kabanov</description>
+			</item>
 	</channel>
 </rss>
